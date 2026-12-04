@@ -130,7 +130,7 @@
     "brand": "Lattafa",
     "category": "Árabes",
     "gender": "Hombre",
-    "price": 62990
+    "price": null
   },
   {
     "name": "KHAMRAH WAHA",
@@ -1235,8 +1235,8 @@
     "name": "YEAH! 100 ML",
     "brand": "Maison Alhambra",
     "category": "Árabes",
-    "gender": "Hombre",
-    "price": 58990
+    "gender": "Unisex",
+    "price": null
   },
   {
     "name": "PINK SHIMMER SECRET EDP 100 ML",
@@ -1600,7 +1600,7 @@
     "brand": "Paco Rabanne",
     "category": "Diseñador",
     "gender": "Hombre",
-    "price": 250990
+    "price": null
   },
   {
     "name": "PURE XS MEN 100 ML",
@@ -1991,8 +1991,8 @@
     "name": "UOMO BORN IN ROMA INTENSE EDP 100 ML",
     "brand": "Valentino",
     "category": "Diseñador",
-    "gender": "Hombre",
-    "price": 364990
+    "gender": "Unisex",
+    "price": null
   },
   {
     "name": "Afnan 9PM EDP 100ML",
