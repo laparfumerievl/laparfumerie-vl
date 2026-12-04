@@ -60,7 +60,7 @@
     "brand": "Lattafa",
     "category": "Árabes",
     "gender": "Hombre",
-    "price": null
+    "price": 103990
   },
   {
     "name": "LATTAFA KIT ASAD & ASAD ZANZIBAR",
@@ -200,7 +200,7 @@
     "brand": "Lattafa",
     "category": "Árabes",
     "gender": "Hombre",
-    "price": null
+    "price": 77990
   },
   {
     "name": "LATTAFA ECLAIRE EDP FEM 100ML",
@@ -732,7 +732,7 @@
     "brand": "Afnan",
     "category": "Árabes",
     "gender": "Hombre",
-    "price": null
+    "price": 88990
   },
   {
     "name": "AFNAN 9PM REBEL EDP 100ML",
@@ -746,7 +746,7 @@
     "brand": "Afnan",
     "category": "Árabes",
     "gender": "Hombre",
-    "price": null
+    "price": 114990
   },
   {
     "name": "AFNAN 9PM FEM EDP 100ML",
@@ -2863,20 +2863,6 @@
     "price": 125990
   },
   {
-    "name": "Afnan 9PM ELIXIR 100ML",
-    "brand": "Afnan",
-    "category": "Árabes",
-    "gender": "Hombre",
-    "price": 88990
-  },
-  {
-    "name": "Afnan 9PM NIGHT OUT 100ML",
-    "brand": "Afnan",
-    "category": "Árabes",
-    "gender": "Hombre",
-    "price": 114990
-  },
-  {
     "name": "Afnan TURATHI AZUL 100ML",
     "brand": "Afnan",
     "category": "Árabes",
@@ -2952,20 +2938,6 @@
     "category": "Árabes",
     "gender": "Hombre",
     "price": 65990
-  },
-  {
-    "name": "Lattafa KIT ASAD 25ML x 4",
-    "brand": "Lattafa",
-    "category": "Árabes",
-    "gender": "Hombre",
-    "price": 103990
-  },
-  {
-    "name": "Lattafa TERIAQ INTENSE 100ML",
-    "brand": "Lattafa",
-    "category": "Árabes",
-    "gender": "Hombre",
-    "price": 77990
   },
   {
     "name": "Maison Alhambra JEAN LOWE FANTASME 100ML",
